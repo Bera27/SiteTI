@@ -1,0 +1,386 @@
+*
+{
+    font-family: "Montserrat";
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+.conteudo
+{
+    text-align: center;
+    color: white;
+}
+
+nav ul
+{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    cursor: pointer;
+}
+
+nav a
+{
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    color: white
+}
+
+nav a:hover
+{
+    color: #05C7F2;
+}
+
+nav ul li img
+{
+    width: 150px;
+}
+
+header h1
+{
+    margin-top: 30px;
+}
+
+body > header button
+{
+    border-radius: 20px;
+    width: 150px;
+    height: 35px;
+    border: 0;
+    background: #05C7F2;
+    color: black;
+    font-size: 11PX;
+    font-weight: 550;
+    margin: 20px 0 100px;
+    cursor: pointer;
+}
+
+button:hover
+{
+    color: white;
+}
+
+body
+{
+    background: #0C2840;
+}
+
+.titulo
+{
+    font-size: 20px;
+}
+
+.destaque
+{
+    color: #05AFF2;
+}
+
+
+/* Parte dos cards */
+
+.card-container
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.card
+{
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background: #0f1f2e;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid #0C2840;
+    transition: 0.3s;
+}
+
+.conteudo-oculto
+{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+    z-index: 1;
+    text-align: left;
+}
+
+.conteudo-oculto h3
+{
+    color: #05C7F2;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.conteudo-oculto p
+{
+    font-size: 12px;
+    line-height: 1.4;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+.capa
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0C2840;
+    z-index: 2;
+    transition: width 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    overflow: hidden;
+}
+
+.capa img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    transition: 0.5s;
+}
+
+.titulo-capa
+{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    transition: opacity 0.3s;
+    white-space: nowrap;
+}
+
+.card:hover .capa
+{
+    width: 120px;
+}
+
+.card:hover .titulo-capa
+{
+    opacity: 0;
+}
+
+.button-card
+{
+    border-radius: 20px;
+    padding: 8px 16px;
+    border: 0;
+    background: #05C7F2;
+    color: black;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.button-card:hover
+{
+    color: white;
+}
+
+/* Sobre nós */
+
+.secao-info
+{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+#quem-somos
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+#quem-somos h1
+{
+    text-align: center;
+}
+
+#quem-somos h2
+{
+    text-align: left;
+    color: #05C7F2;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+#quem-somos .texto
+{
+    text-align: left;
+    max-width: 800px;
+    width: 100%;
+    line-height: 1.6;
+}
+
+#quem-somos h3
+{
+    text-align: left;
+    margin-top: 20px;
+}
+
+#quem-somos .card:hover
+{
+    color: #0f1f2e;
+    background: #05AFF2;
+}
+
+#quem-somos .card h3
+{
+    text-align: center;
+}
+
+#quem-somos .card p
+{
+    text-align: center;
+}
+
+#quem-somos .card ul li
+{
+    font-size: 14px;
+    text-align: left;
+}
+
+/* contato */
+
+.card-two
+{
+    display: flex;
+    margin: 0 auto;
+    padding: 40px;
+    width: 1000px;
+    background: white;
+    border-radius: 20px;
+    gap: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.form-lado
+{
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo
+{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.campo label
+{
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.campo input, .campo textarea
+{
+    padding: 12px 20px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+}
+
+.campo textarea
+{
+    height: 100px;
+    resize: nome;
+}
+
+.card-two input::placeholder
+{
+    color: rgba(22, 20, 20, 0.5);
+    font-style: italic;
+    font-size: 12px;
+}
+
+.btn-enviar
+{
+    background: #05AFF2;
+    color: white;
+    font-weight: bold;
+    height: 45px;
+    border-radius: 10px;
+    margin: 10px 0 0 0;
+    width: 100%;
+    border: 0;
+    cursor: pointer;
+}
+
+.btn-enviar:hover
+{
+    color: #0f1f2e;
+}
+
+.info-lado 
+{
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-box
+{
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.info-box:hover
+{
+    background: #eee;
+}
+
+.info-box i {
+    font-size: 24px;
+    color: #3b31d8; /* Cor dos ícones */
+    margin-bottom: 10px;
+}
+
+.info-box h4 {
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.info-box p {
+    color: #777 !important;
+    font-size: 12px !important;
+    margin: 0;
+}
